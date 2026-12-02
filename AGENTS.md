@@ -518,7 +518,7 @@ Dry run (the release build of a branch, nothing published, nobody notified): `gh
 
 ## Shared memory
 
-The owner's Claude sessions (local, cloud and chat) share notes in the Google Drive folder "Claude Memory", one doc per topic; this repo's doc is "app: green-light". If you have the Google Drive connector:
+The owner's Claude sessions (local, cloud and chat) share notes in the Google Drive folder "AI Memory", one doc per topic; this repo's doc is "app: green-light". If you have the Google Drive connector:
 
-- Before starting work, read that doc and the "prefs:" docs for decisions, things already tried or ruled out, and the release state.
-- After meaningful work (a release, a decision, a failed attempt worth not repeating, an open issue), update the doc. The connector can't edit a doc's text: create a replacement doc with the same title in that folder, then trash the old one. The folder's "README - how this folder works" doc has the conventions.
+- Before starting work, read "START HERE - any AI", then "NOW - current state (read first)", then this repo's doc (Current state first).
+- After work, overwrite the doc's Current state and your line in NOW. The connector can't edit a doc's text: create a replacement doc with the same title in that folder, then trash the old one. The folder's "README - how this folder works" doc has the conventions.
